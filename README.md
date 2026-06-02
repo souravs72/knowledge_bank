@@ -4,9 +4,19 @@ Personal notes, scripts, and reusable setup guides.
 
 ## Contents
 
+| File / Folder | Description |
+|---------------|-------------|
+| [`setup-react-native-dev.sh`](./setup-react-native-dev.sh) | One-shot Ubuntu 24.04 setup for React Native Android development |
+| [`erpnext-accounting/`](./erpnext-accounting/) | ERPNext Accounting module guides (beginner to pro) |
+
+### ERPNext Accounting guides
+
 | File | Description |
 |------|-------------|
-| [`setup-react-native-dev.sh`](./setup-react-native-dev.sh) | One-shot Ubuntu 24.04 setup for React Native Android development |
+| [`ERPNext-Accounting-Master-Guide.md`](./erpnext-accounting/ERPNext-Accounting-Master-Guide.md) | Part 1 — concepts, terms, module map, transactions, reports, glossary |
+| [`ERPNext-Accounting-Workbook-Part2.md`](./erpnext-accounting/ERPNext-Accounting-Workbook-Part2.md) | Part 2 — scenarios, UI walkthroughs, exercises with answers |
+
+Based on the ERPNext codebase and [official docs](https://docs.erpnext.com/docs/user/manual/en/accounts).
 
 ---
 
