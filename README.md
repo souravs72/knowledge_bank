@@ -8,6 +8,34 @@ Personal notes, scripts, and reusable setup guides.
 |---------------|-------------|
 | [`setup-react-native-dev.sh`](./setup-react-native-dev.sh) | One-shot Ubuntu 24.04 setup for React Native Android development |
 | [`erpnext-accounting/`](./erpnext-accounting/) | ERPNext Accounting module guides (beginner to pro) |
+| [`erpnext-mastery/`](./erpnext-mastery/) | Full ERPNext implementation curriculum (source-derived from local bench) |
+
+### ERPNext Mastery curriculum
+
+Scanned from `~/Desktop/frappe-bench/apps/{frappe,erpnext,hrms}` — **956 DocTypes**, **219 reports**.
+
+| Entry | Description |
+|-------|-------------|
+| [`erpnext-mastery/README.md`](./erpnext-mastery/README.md) | Start here — index and regeneration commands |
+| [`00-system-map.md`](./erpnext-mastery/00-system-map.md) | Module hierarchy, transactions, GL matrix |
+| [`01-learning-roadmap.md`](./erpnext-mastery/01-learning-roadmap.md) | 12-week study order |
+| [`PROGRESS.md`](./erpnext-mastery/PROGRESS.md) | Completion checklist |
+| [`modules/`](./erpnext-mastery/modules/) | Per-module guides (ERPNext, HRMS, Frappe) |
+| [`business-processes/`](./erpnext-mastery/business-processes/) | Quote-to-cash, P2P, inventory, payroll, assets |
+| [`accounting-foundation/`](./erpnext-mastery/accounting-foundation/) | Debit/credit, TB, GST notes, GL map |
+| [`developer-guide/`](./erpnext-mastery/developer-guide/) | DocTypes, controllers, hooks, API |
+| [`consultant-playbook/`](./erpnext-mastery/consultant-playbook/) | Implementation lifecycle |
+| [`support-engineer/`](./erpnext-mastery/support-engineer/) | Common tickets & RCA |
+| [`exams/`](./erpnext-mastery/exams/) | Scenario-based assessments |
+| [`project/pharma-implementation.md`](./erpnext-mastery/project/pharma-implementation.md) | Capstone: pharma distributor |
+
+Regenerate after bench upgrades:
+
+```bash
+cd ~/Desktop/frappe-bench
+python3 ~/Desktop/knowledge_bank/erpnext-mastery/scripts/scan_doctypes.py
+python3 ~/Desktop/knowledge_bank/erpnext-mastery/scripts/generate_curriculum.py
+```
 
 ### ERPNext Accounting guides
 

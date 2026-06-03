@@ -1,0 +1,7029 @@
+{
+  "frappe": {
+    "Integrations": {
+      "doctypes": [
+        {
+          "name": "Slack Webhook URL",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Integration Request",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "OAuth Client",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Push Notification Settings",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Webhook Request Log",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "OAuth Authorization Code",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Geolocation Settings",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Query Parameters",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Google Settings",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Social Login Key",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Google Calendar",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "OAuth Settings",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Webhook",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "LDAP Group Mapping",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Google Contacts",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Token Cache",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "OAuth Client Role",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "OAuth Scope",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Webhook Data",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Webhook Header",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "OAuth Provider Settings",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "LDAP Settings",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Connected App",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "OAuth Bearer Token",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        }
+      ],
+      "reports": []
+    },
+    "Custom": {
+      "doctypes": [
+        {
+          "name": "Customize Form Field",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Custom Field",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Property Setter",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Client Script",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "DocType Layout Field",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "DocType Layout",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Customize Form",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        }
+      ],
+      "reports": [
+        {
+          "name": "Audit System Hooks",
+          "report_type": "Script Report",
+          "ref_doctype": "Property Setter"
+        }
+      ]
+    },
+    "Geo": {
+      "doctypes": [
+        {
+          "name": "Country",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Currency",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        }
+      ],
+      "reports": []
+    },
+    "Desk": {
+      "doctypes": [
+        {
+          "name": "Calendar View",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Desktop Icon",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Tag Link",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Tag",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Event Participants",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "ToDo",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Workspace",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Custom HTML Block",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Sidebar Item Group",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Dashboard Chart Link",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Number Card",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Workspace Chart",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Bulk Update",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Console Log",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Event Notifications",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Kanban Board",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Notification Settings",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Workspace Link",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Changelog Feed",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Dashboard",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "List View Settings",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Notification Subscribed Document",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Global Search Settings",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "System Health Report Tables",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Sidebar Item Group Link",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Workspace Sidebar Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Route History",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "System Health Report Failing Jobs",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Module Onboarding",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Desktop Layout",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "List Filter",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Workspace Quick List",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Workspace Custom Block",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Notification Log",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Dashboard Chart Source",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Kanban Board Column",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "System Console",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Dashboard Chart Field",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Dashboard Chart",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Workspace Shortcut",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Onboarding Step",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Dashboard Settings",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "System Health Report",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Onboarding Step Map",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "System Health Report Errors",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Event",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Form Tour Step",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Workspace Number Card",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "System Health Report Workers",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "System Health Report Queue",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Global Search DocType",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Number Card Link",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Desktop Settings",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Workspace Sidebar",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Form Tour",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Onboarding Permission",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Note",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Note Seen By",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        }
+      ],
+      "reports": [
+        {
+          "name": "ToDo",
+          "report_type": "Script Report",
+          "ref_doctype": "ToDo"
+        }
+      ]
+    },
+    "Contacts": {
+      "doctypes": [
+        {
+          "name": "Salutation",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Contact Phone",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Address Template",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Contact Email",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Contact",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Gender",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Address",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        }
+      ],
+      "reports": [
+        {
+          "name": "Addresses And Contacts",
+          "report_type": "Script Report",
+          "ref_doctype": "Address"
+        }
+      ]
+    },
+    "Email": {
+      "doctypes": [
+        {
+          "name": "Email Rule",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Reply To Address",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Document Follow",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Email Group Member",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Email Unsubscribe",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Unhandled Email",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "IMAP Folder",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Email Account",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Email Queue Recipient",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Email Queue",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Notification Recipient",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Email Domain",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Email Group",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Email Template",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Notification",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Auto Email Report",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Email Flag Queue",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        }
+      ],
+      "reports": []
+    },
+    "Website": {
+      "doctypes": [
+        {
+          "name": "Social Link Settings",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Web Form",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Help Category",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "About Us Settings",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Website Route Meta",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Web Form Field",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "About Us Team Member",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Website Meta Tag",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Color",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Personal Data Download Request",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Website Script",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Website Theme",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "UTM Campaign",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Website Settings",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Web Page View",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Web Template Field",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Discussion Reply",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Portal Menu Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Web Form List Column",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Personal Data Deletion Step",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "UTM Medium",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Portal Settings",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Help Article",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Top Bar Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Company History",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Personal Data Deletion Request",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Website Theme Ignore App",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "UTM Source",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Website Sidebar",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Website Route Redirect",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Web Page",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Discussion Topic",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Website Sidebar Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Contact Us Settings",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Website Slideshow Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Web Template",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Website Slideshow",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Web Page Block",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        }
+      ],
+      "reports": [
+        {
+          "name": "Website Analytics",
+          "report_type": "Script Report",
+          "ref_doctype": "Web Page View"
+        }
+      ]
+    },
+    "Automation": {
+      "doctypes": [
+        {
+          "name": "Auto Repeat User",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Auto Repeat",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Assignment Rule",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Reminder",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Auto Repeat Day",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Milestone Tracker",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Assignment Rule User",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Milestone",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Assignment Rule Day",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        }
+      ],
+      "reports": []
+    },
+    "Printing": {
+      "doctypes": [
+        {
+          "name": "Print Format",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Letter Head",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Print Style",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Print Format Field Template",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Print Heading",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Network Printer Settings",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Print Settings",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        }
+      ],
+      "reports": []
+    },
+    "Workflow": {
+      "doctypes": [
+        {
+          "name": "Workflow Action Master",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Workflow Transition Task",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Workflow Transition Tasks",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Workflow Action Permitted Role",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Workflow Document State",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Workflow State",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Workflow Transition",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Workflow Action",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Workflow",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        }
+      ],
+      "reports": []
+    },
+    "Core": {
+      "doctypes": [
+        {
+          "name": "Translation",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Document Naming Settings",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Deleted Document",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "DocType State",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "User Role Profile",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Server Script",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Navbar Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "User Select Document Type",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Session Default Settings",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Comment",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Permission Type",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Communication Link",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "User Group Member",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Has Domain",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Audit Trail",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Recorder Suggested Index",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Data Import Log",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "User Permission",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Has Role",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "DocType Action",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "RQ Worker",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "DefaultValue",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "DocShare",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Error Log",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "User Document Type",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "File",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Report",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Session Default",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "User Type Module",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "SMS Parameter",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Navbar Settings",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Activity Log",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Permission Inspector",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Document Naming Rule Condition",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "User Type",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "User Session Display",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Security Settings",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Document Naming Rule",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Version",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Scheduled Job Log",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Dynamic Link",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Logs To Clear",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Domain",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Permission Log",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "System Settings",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Custom Role",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Submission Queue",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Domain Settings",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Role Replication",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Security Settings Language",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Block Module",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "User Email",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Language",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Package Import",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Log Setting User",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Role Profile",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "DocPerm",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "User Invitation",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "View Log",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Security Settings Contact",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Module Profile",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Patch Log",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Custom DocPerm",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "User Social Login",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Package",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "DocField",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Amended Document Naming Settings",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Role Permission for Page and Report",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Installed Applications",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Scheduler Event",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Scheduled Job Type",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Prepared Report",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Module Def",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Communication",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Report Filter",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Role",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "DocType",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Success Action",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "User Role",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Page",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Installed Application",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Document Share Key",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "DocType Link",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Data Import",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "SMS Log",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Access Log",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Recorder Query",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Log Settings",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "SMS Settings",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Data Export",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "User Group",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "RQ Job",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Package Release",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "User",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "API Request Log",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Report Column",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Recorder",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        }
+      ],
+      "reports": [
+        {
+          "name": "Database Storage Usage By Tables",
+          "report_type": "Script Report",
+          "ref_doctype": "Error Log"
+        },
+        {
+          "name": "Document Share Report",
+          "report_type": "Report Builder",
+          "ref_doctype": "DocShare"
+        },
+        {
+          "name": "Permitted Documents For User",
+          "report_type": "Script Report",
+          "ref_doctype": "User"
+        },
+        {
+          "name": "User Doctype Permissions",
+          "report_type": "Script Report",
+          "ref_doctype": "User"
+        },
+        {
+          "name": "Prepared Report Analytics",
+          "report_type": "Script Report",
+          "ref_doctype": "Prepared Report"
+        }
+      ]
+    }
+  },
+  "erpnext": {
+    "Support": {
+      "doctypes": [
+        {
+          "name": "Pause SLA On Status",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Warranty Claim",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Issue Priority",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Support Settings",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Issue",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Service Day",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Service Level Agreement",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "SLA Fulfilled On Status",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Service Level Priority",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Issue Type",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Support Search Source",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        }
+      ],
+      "reports": [
+        {
+          "name": "Support Hour Distribution",
+          "report_type": "Script Report",
+          "ref_doctype": "Issue"
+        },
+        {
+          "name": "Issue Analytics",
+          "report_type": "Script Report",
+          "ref_doctype": "Issue"
+        },
+        {
+          "name": "First Response Time for Issues",
+          "report_type": "Script Report",
+          "ref_doctype": "Issue"
+        },
+        {
+          "name": "Issue Summary",
+          "report_type": "Script Report",
+          "ref_doctype": "Issue"
+        }
+      ]
+    },
+    "Telephony": {
+      "doctypes": [
+        {
+          "name": "Incoming Call Settings",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Voice Call Settings",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Call Log",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Telephony Call Type",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Incoming Call Handling Schedule",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        }
+      ],
+      "reports": []
+    },
+    "ERPNext Integrations": {
+      "doctypes": [
+        {
+          "name": "Plaid Settings",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        }
+      ],
+      "reports": []
+    },
+    "CRM": {
+      "doctypes": [
+        {
+          "name": "Competitor",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Contract Template Fulfilment Terms",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Appointment",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Opportunity Lost Reason Detail",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Contract Fulfilment Checklist",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Sales Stage",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Opportunity Type",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Competitor Detail",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Contract Template",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Opportunity",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "CRM Settings",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Availability Of Slots",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Opportunity Lost Reason",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Email Campaign",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Lost Reason Detail",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Campaign",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Opportunity Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Appointment Booking Settings",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Contract",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Lead",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Prospect Lead",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Prospect Opportunity",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Campaign Email Schedule",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Prospect",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "CRM Note",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Appointment Booking Slots",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Market Segment",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        }
+      ],
+      "reports": [
+        {
+          "name": "Lost Opportunity",
+          "report_type": "Script Report",
+          "ref_doctype": "Opportunity"
+        },
+        {
+          "name": "Lead Owner Efficiency",
+          "report_type": "Script Report",
+          "ref_doctype": "Lead"
+        },
+        {
+          "name": "Sales Pipeline Analytics",
+          "report_type": "Script Report",
+          "ref_doctype": "Opportunity"
+        },
+        {
+          "name": "Opportunity Summary by Sales Stage",
+          "report_type": "Script Report",
+          "ref_doctype": "Opportunity"
+        },
+        {
+          "name": "Campaign Efficiency",
+          "report_type": "Script Report",
+          "ref_doctype": "Lead"
+        },
+        {
+          "name": "Lead Conversion Time",
+          "report_type": "Script Report",
+          "ref_doctype": "Communication"
+        },
+        {
+          "name": "Lead Details",
+          "report_type": "Script Report",
+          "ref_doctype": "Lead"
+        },
+        {
+          "name": "Prospects Engaged But Not Converted",
+          "report_type": "Script Report",
+          "ref_doctype": "Lead"
+        },
+        {
+          "name": "First Response Time for Opportunity",
+          "report_type": "Script Report",
+          "ref_doctype": "Opportunity"
+        }
+      ]
+    },
+    "Quality Management": {
+      "doctypes": [
+        {
+          "name": "Quality Review",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Quality Meeting Minutes",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Quality Procedure Process",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Quality Goal",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Quality Procedure",
+          "submittable": false,
+          "single": false,
+          "tree": true
+        },
+        {
+          "name": "Quality Feedback Parameter",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Quality Feedback Template Parameter",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Quality Meeting Agenda",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Quality Action Resolution",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Quality Action",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Quality Goal Objective",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Quality Meeting",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Quality Feedback",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Quality Review Objective",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Quality Feedback Template",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Non Conformance",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        }
+      ],
+      "reports": [
+        {
+          "name": "Review",
+          "report_type": "Query Report",
+          "ref_doctype": "Quality Action"
+        }
+      ]
+    },
+    "Portal": {
+      "doctypes": [
+        {
+          "name": "Website Filter Field",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Website Attribute",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        }
+      ],
+      "reports": []
+    },
+    "Assets": {
+      "doctypes": [
+        {
+          "name": "Asset Capitalization Service Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Asset Activity",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Asset Maintenance Task",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Asset Maintenance Log",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Asset Value Adjustment",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Maintenance Team Member",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Asset Movement Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Asset Capitalization Asset Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Asset Repair Consumed Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Asset Category Account",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Linked Location",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Asset Capitalization Stock Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Asset Movement",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Asset",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Asset Repair",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Asset Shift Allocation",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Asset Maintenance Team",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Depreciation Schedule",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Asset Category",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Asset Depreciation Schedule",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Asset Shift Factor",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Asset Repair Purchase Invoice",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Asset Capitalization",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Asset Maintenance",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Location",
+          "submittable": false,
+          "single": false,
+          "tree": true
+        },
+        {
+          "name": "Asset Finance Book",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        }
+      ],
+      "reports": [
+        {
+          "name": "Asset Activity",
+          "report_type": "Report Builder",
+          "ref_doctype": "Asset Activity"
+        },
+        {
+          "name": "Fixed Asset Register",
+          "report_type": "Script Report",
+          "ref_doctype": "Asset"
+        },
+        {
+          "name": "Asset Maintenance",
+          "report_type": "Report Builder",
+          "ref_doctype": "Asset Maintenance"
+        }
+      ]
+    },
+    "Regional": {
+      "doctypes": [
+        {
+          "name": "UAE VAT Account",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Import Supplier Invoice",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "South Africa VAT Settings",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Lower Deduction Certificate",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "UAE VAT Settings",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        }
+      ],
+      "reports": [
+        {
+          "name": "VAT Audit Report",
+          "report_type": "Script Report",
+          "ref_doctype": "GL Entry"
+        },
+        {
+          "name": "Electronic Invoice Register",
+          "report_type": "Script Report",
+          "ref_doctype": "Sales Invoice"
+        },
+        {
+          "name": "UAE VAT 201",
+          "report_type": "Script Report",
+          "ref_doctype": "GL Entry"
+        },
+        {
+          "name": "IRS 1099",
+          "report_type": "Script Report",
+          "ref_doctype": "Supplier"
+        }
+      ]
+    },
+    "Manufacturing": {
+      "doctypes": [
+        {
+          "name": "Job Card Secondary Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "BOM Update Batch",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Job Card Time Log",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Downtime Entry",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Operation",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "BOM Creator",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "BOM Explosion Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Master Production Schedule Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Production Plan Sub Assembly Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Job Card Operation",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "BOM Website Operation",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Workstation Operating Component",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "BOM Update Tool",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Production Plan Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Work Order Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Work Order Operation",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "BOM Update Log",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "BOM Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Material Request Plan Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Workstation Cost",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Workstation",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Workstation Type",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Blanket Order Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Production Plan Material Request Warehouse",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "BOM Website Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Sales Forecast",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Sub Operation",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Blanket Order",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Routing",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Production Plan",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Work Order",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "BOM",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "BOM Creator Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Production Plan Item Reference",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Plant Floor",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Job Card",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Workstation Working Hour",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "BOM Operation",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Manufacturing Settings",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Production Plan Sales Order",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Master Production Schedule",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Job Card Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Production Plan Material Request",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Sales Forecast Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "BOM Secondary Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Job Card Scheduled Time",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Workstation Operating Component Account",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        }
+      ],
+      "reports": [
+        {
+          "name": "Open Work Orders",
+          "report_type": "Query Report",
+          "ref_doctype": "Work Order"
+        },
+        {
+          "name": "Quality Inspection Summary",
+          "report_type": "Script Report",
+          "ref_doctype": "Quality Inspection"
+        },
+        {
+          "name": "Production Planning Report",
+          "report_type": "Script Report",
+          "ref_doctype": "Work Order"
+        },
+        {
+          "name": "BOM Variance Report",
+          "report_type": "Script Report",
+          "ref_doctype": "Stock Entry"
+        },
+        {
+          "name": "BOM Operations Time",
+          "report_type": "Script Report",
+          "ref_doctype": "BOM"
+        },
+        {
+          "name": "Production Plan Summary",
+          "report_type": "Script Report",
+          "ref_doctype": "Production Plan"
+        },
+        {
+          "name": "Work Order Summary",
+          "report_type": "Script Report",
+          "ref_doctype": "Work Order"
+        },
+        {
+          "name": "Work Order Stock Report",
+          "report_type": "Script Report",
+          "ref_doctype": "Work Order"
+        },
+        {
+          "name": "Exponential Smoothing Forecasting",
+          "report_type": "Script Report",
+          "ref_doctype": "Sales Order"
+        },
+        {
+          "name": "Downtime Analysis",
+          "report_type": "Script Report",
+          "ref_doctype": "Downtime Entry"
+        },
+        {
+          "name": "Issued Items Against Work Order",
+          "report_type": "Query Report",
+          "ref_doctype": "Work Order"
+        },
+        {
+          "name": "Completed Work Orders",
+          "report_type": "Query Report",
+          "ref_doctype": "Work Order"
+        },
+        {
+          "name": "Production Analytics",
+          "report_type": "Script Report",
+          "ref_doctype": "Work Order"
+        },
+        {
+          "name": "BOM Stock Analysis",
+          "report_type": "Script Report",
+          "ref_doctype": "BOM"
+        },
+        {
+          "name": "Work Orders in Progress",
+          "report_type": "Query Report",
+          "ref_doctype": "Work Order"
+        },
+        {
+          "name": "BOM Explorer",
+          "report_type": "Script Report",
+          "ref_doctype": "BOM"
+        },
+        {
+          "name": "Work Order Consumed Materials",
+          "report_type": "Script Report",
+          "ref_doctype": "Work Order"
+        },
+        {
+          "name": "Material Requirements Planning Report",
+          "report_type": "Script Report",
+          "ref_doctype": "Master Production Schedule"
+        },
+        {
+          "name": "Cost of Poor Quality Report",
+          "report_type": "Script Report",
+          "ref_doctype": "Job Card"
+        },
+        {
+          "name": "Job Card Summary",
+          "report_type": "Script Report",
+          "ref_doctype": "Job Card"
+        },
+        {
+          "name": "Process Loss Report",
+          "report_type": "Script Report",
+          "ref_doctype": "Work Order"
+        }
+      ]
+    },
+    "Maintenance": {
+      "doctypes": [
+        {
+          "name": "Maintenance Schedule Detail",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Maintenance Schedule Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Maintenance Visit",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Maintenance Schedule",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Maintenance Visit Purpose",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        }
+      ],
+      "reports": [
+        {
+          "name": "Maintenance Schedules",
+          "report_type": "Query Report",
+          "ref_doctype": "Maintenance Schedule"
+        }
+      ]
+    },
+    "Accounts": {
+      "doctypes": [
+        {
+          "name": "Overdue Payment",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Payment Reconciliation Allocation",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Sales Invoice Reference",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Cheque Print Template",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Fiscal Year Company",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Payment Order",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Party Account",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Fiscal Year",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Purchase Invoice Advance",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Process Payment Reconciliation Log",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Subscription Plan",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Repost Accounting Ledger",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Dunning Letter Text",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Shipping Rule Country",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Unreconcile Payment",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Dunning",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Process Payment Reconciliation Log Allocations",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Transaction Deletion Record Details",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Finance Book",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Process Subscription",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Process Payment Reconciliation",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Repost Accounting Ledger Items",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "POS Invoice Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Payment Schedule",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Sales Taxes and Charges",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Bank Account Type",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Subscription Settings",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Process Deferred Accounting",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Account",
+          "submittable": false,
+          "single": false,
+          "tree": true
+        },
+        {
+          "name": "Exchange Rate Revaluation",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Payment Entry",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "South Africa VAT Account",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Process Period Closing Voucher Detail",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Bank Guarantee",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Party Link",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Payment Gateway Account",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Share Type",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Unreconcile Payment Entries",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "POS Field",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Account Category",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Bank Transaction Mapping",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Account Closing Balance",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Ledger Health Monitor",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Payment Request",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Tax Withholding Entry",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Monthly Distribution Percentage",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Pricing Rule Brand",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Subscription Invoice",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Tax Withholding Rate",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Accounting Dimension",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Tax Rule",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Bank Statement Import",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Budget Distribution",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Process Statement Of Accounts",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "PSOA Cost Center",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Sales Invoice",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Journal Entry Template",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Supplier Group Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "POS Profile User",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Tax Withholding Category",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "POS Closing Entry Taxes",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Bank",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Loyalty Point Entry",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "POS Payment Method",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Territory Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Sales Invoice Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Shipping Rule",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Bank Transaction Payments",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Cost Center",
+          "submittable": false,
+          "single": false,
+          "tree": true
+        },
+        {
+          "name": "Repost Payment Ledger",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Customer Group Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Purchase Invoice",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Shipping Rule Condition",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Process Statement Of Accounts CC",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Journal Entry",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Dunning Type",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Payment Entry Reference",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "POS Customer Group",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Invoice Discounting",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Promotional Scheme Price Discount",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "POS Closing Entry Detail",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "POS Profile",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Repost Allowed Types",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Sales Partner Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Coupon Code",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Process Period Closing Voucher",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Currency Exchange Settings",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Currency Exchange Settings Result",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "POS Opening Entry Detail",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Tax Withholding Group",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Pricing Rule Detail",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Financial Report Row",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Closed Document",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Payment Reference",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Cost Center Allocation",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Monthly Distribution",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Subscription",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Bank Account Subtype",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Currency Exchange Settings Details",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Accounts Settings",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Customer Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Repost Payment Ledger Items",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Purchase Taxes and Charges",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Bisect Accounting Statements",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Payment Ledger Entry",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "POS Search Fields",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "POS Item Group",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Pegged Currency Details",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Pegged Currencies",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "POS Invoice Reference",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Shareholder",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Advance Payment Ledger Entry",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Journal Entry Template Account",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Cost Center Allocation Percentage",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Process Statement Of Accounts Customer",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Allowed Dimension",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Item Tax Template Detail",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Period Closing Voucher",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Ledger Merge",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Opening Invoice Creation Tool Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Accounting Dimension Detail",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Bank Account",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Journal Entry Account",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Supplier Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Accounting Period",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Accounting Dimension Filter",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Sales Invoice Timesheet",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "POS Opening Entry",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Discounted Invoice",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Loyalty Point Entry Redemption",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Payment Reconciliation Invoice",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Ledger Health",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Tax Category",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "POS Settings",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Applicable On Account",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Opening Invoice Creation Tool",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Mode of Payment Account",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Promotional Scheme",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Bisect Nodes",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Sales Invoice Payment",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Share Transfer",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Cashier Closing Payments",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "POS Closing Entry",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "POS Invoice",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Payment Terms Template",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Payment Order Reference",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Payment Term",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Exchange Rate Revaluation Account",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Pricing Rule Item Group",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Bank Transaction",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Mode of Payment",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Financial Report Template",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Tax Withholding Account",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Bank Reconciliation Tool",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Purchase Taxes and Charges Template",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Share Balance",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Subscription Plan Detail",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Ledger Merge Accounts",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Chart of Accounts Importer",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Campaign Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "PSOA Project",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "POS Invoice Merge Log",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Ledger Health Monitor Company",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Payment Entry Deduction",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Allowed To Transact With",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Item Wise Tax Detail",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Cashier Closing",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Promotional Scheme Product Discount",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Loyalty Program",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Loyalty Program Collection",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Sales Taxes and Charges Template",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Advance Taxes and Charges",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "GL Entry",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Pricing Rule Item Code",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Payment Terms Template Detail",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Pricing Rule",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Bank Clearance Detail",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Sales Invoice Advance",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Budget",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Payment Reconciliation Payment",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Payment Reconciliation",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Purchase Invoice Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Bank Clearance",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Budget Account",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Item Tax Template",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        }
+      ],
+      "reports": [
+        {
+          "name": "Deferred Revenue and Expense",
+          "report_type": "Script Report",
+          "ref_doctype": "GL Entry"
+        },
+        {
+          "name": "Accounts Receivable",
+          "report_type": "Script Report",
+          "ref_doctype": "Sales Invoice"
+        },
+        {
+          "name": "Accounts Payable Summary",
+          "report_type": "Script Report",
+          "ref_doctype": "Purchase Invoice"
+        },
+        {
+          "name": "Financial Ratios",
+          "report_type": "Script Report",
+          "ref_doctype": "Account"
+        },
+        {
+          "name": "Sales Payment Summary",
+          "report_type": "Script Report",
+          "ref_doctype": "Sales Invoice"
+        },
+        {
+          "name": "TDS Computation Summary",
+          "report_type": "Script Report",
+          "ref_doctype": "Purchase Invoice"
+        },
+        {
+          "name": "Inactive Sales Items",
+          "report_type": "Script Report",
+          "ref_doctype": "Sales Invoice"
+        },
+        {
+          "name": "Received Items To Be Billed",
+          "report_type": "Script Report",
+          "ref_doctype": "Purchase Invoice"
+        },
+        {
+          "name": "Budget Variance Report",
+          "report_type": "Script Report",
+          "ref_doctype": "Cost Center"
+        },
+        {
+          "name": "Gross and Net Profit Report",
+          "report_type": "Script Report",
+          "ref_doctype": "GL Entry"
+        },
+        {
+          "name": "Account Balance",
+          "report_type": "Script Report",
+          "ref_doctype": "Bank Account"
+        },
+        {
+          "name": "Delivered Items To Be Billed",
+          "report_type": "Script Report",
+          "ref_doctype": "Sales Invoice"
+        },
+        {
+          "name": "Consolidated Financial Statement",
+          "report_type": "Script Report",
+          "ref_doctype": "Account"
+        },
+        {
+          "name": "Trial Balance for Party",
+          "report_type": "Script Report",
+          "ref_doctype": "GL Entry"
+        },
+        {
+          "name": "Payment Period Based On Invoice Date",
+          "report_type": "Script Report",
+          "ref_doctype": "Journal Entry"
+        },
+        {
+          "name": "General Ledger",
+          "report_type": "Script Report",
+          "ref_doctype": "GL Entry"
+        },
+        {
+          "name": "Voucher-wise Balance",
+          "report_type": "Script Report",
+          "ref_doctype": "GL Entry"
+        },
+        {
+          "name": "Item-wise Purchase Register",
+          "report_type": "Script Report",
+          "ref_doctype": "Purchase Invoice"
+        },
+        {
+          "name": "Sales Register",
+          "report_type": "Script Report",
+          "ref_doctype": "Sales Invoice"
+        },
+        {
+          "name": "Purchase Register",
+          "report_type": "Script Report",
+          "ref_doctype": "Purchase Invoice"
+        },
+        {
+          "name": "Customer Ledger Summary",
+          "report_type": "Script Report",
+          "ref_doctype": "Sales Invoice"
+        },
+        {
+          "name": "Accounts Receivable Summary",
+          "report_type": "Script Report",
+          "ref_doctype": "Sales Invoice"
+        },
+        {
+          "name": "Bank Reconciliation Statement",
+          "report_type": "Script Report",
+          "ref_doctype": "Journal Entry"
+        },
+        {
+          "name": "Asset Depreciation Ledger",
+          "report_type": "Script Report",
+          "ref_doctype": "Asset"
+        },
+        {
+          "name": "Supplier Ledger Summary",
+          "report_type": "Script Report",
+          "ref_doctype": "Purchase Invoice"
+        },
+        {
+          "name": "Profitability Analysis",
+          "report_type": "Script Report",
+          "ref_doctype": "GL Entry"
+        },
+        {
+          "name": "Billed Items To Be Received",
+          "report_type": "Script Report",
+          "ref_doctype": "Purchase Invoice"
+        },
+        {
+          "name": "Trial Balance (Simple)",
+          "report_type": "Query Report",
+          "ref_doctype": "GL Entry"
+        },
+        {
+          "name": "Purchase Invoice Trends",
+          "report_type": "Script Report",
+          "ref_doctype": "Purchase Invoice"
+        },
+        {
+          "name": "Share Ledger",
+          "report_type": "Script Report",
+          "ref_doctype": "Share Transfer"
+        },
+        {
+          "name": "Cheques and Deposits Incorrectly cleared",
+          "report_type": "Script Report",
+          "ref_doctype": "Payment Entry"
+        },
+        {
+          "name": "Payment Ledger",
+          "report_type": "Script Report",
+          "ref_doctype": "Payment Ledger Entry"
+        },
+        {
+          "name": "Sales Invoice Trends",
+          "report_type": "Script Report",
+          "ref_doctype": "Sales Invoice"
+        },
+        {
+          "name": "Dimension-wise Accounts Balance Report",
+          "report_type": "Script Report",
+          "ref_doctype": "GL Entry"
+        },
+        {
+          "name": "Cash Flow",
+          "report_type": "Script Report",
+          "ref_doctype": "GL Entry"
+        },
+        {
+          "name": "Accounts Payable",
+          "report_type": "Script Report",
+          "ref_doctype": "Purchase Invoice"
+        },
+        {
+          "name": "Tax Withholding Details",
+          "report_type": "Script Report",
+          "ref_doctype": "Purchase Invoice"
+        },
+        {
+          "name": "Asset Depreciations and Balances",
+          "report_type": "Script Report",
+          "ref_doctype": "Asset"
+        },
+        {
+          "name": "Invalid Ledger Entries",
+          "report_type": "Script Report",
+          "ref_doctype": "GL Entry"
+        },
+        {
+          "name": "Sales Partners Commission",
+          "report_type": "Query Report",
+          "ref_doctype": "Sales Invoice"
+        },
+        {
+          "name": "Balance Sheet",
+          "report_type": "Script Report",
+          "ref_doctype": "GL Entry"
+        },
+        {
+          "name": "Bank Clearance Summary",
+          "report_type": "Script Report",
+          "ref_doctype": "Journal Entry"
+        },
+        {
+          "name": "Custom Financial Statement",
+          "report_type": "Script Report",
+          "ref_doctype": "GL Entry"
+        },
+        {
+          "name": "General and Payment Ledger Comparison",
+          "report_type": "Script Report",
+          "ref_doctype": "GL Entry"
+        },
+        {
+          "name": "Share Balance",
+          "report_type": "Script Report",
+          "ref_doctype": "Share Transfer"
+        },
+        {
+          "name": "Consolidated Trial Balance",
+          "report_type": "Script Report",
+          "ref_doctype": "GL Entry"
+        },
+        {
+          "name": "POS Register",
+          "report_type": "Script Report",
+          "ref_doctype": "POS Invoice"
+        },
+        {
+          "name": "Item-wise Sales Register",
+          "report_type": "Script Report",
+          "ref_doctype": "Sales Invoice"
+        },
+        {
+          "name": "Gross Profit",
+          "report_type": "Script Report",
+          "ref_doctype": "Sales Invoice"
+        },
+        {
+          "name": "Profit and Loss Statement",
+          "report_type": "Script Report",
+          "ref_doctype": "GL Entry"
+        },
+        {
+          "name": "Trial Balance",
+          "report_type": "Script Report",
+          "ref_doctype": "GL Entry"
+        },
+        {
+          "name": "Calculated Discount Mismatch",
+          "report_type": "Script Report",
+          "ref_doctype": "Version"
+        }
+      ]
+    },
+    "Projects": {
+      "doctypes": [
+        {
+          "name": "Task",
+          "submittable": false,
+          "single": false,
+          "tree": true
+        },
+        {
+          "name": "Project User",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Project Update",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Project Type",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Project",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Activity Cost",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Task Depends On",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Task Type",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Project Template Task",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Activity Type",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Project Template",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Timesheet",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Projects Settings",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Dependent Task",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Timesheet Detail",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        }
+      ],
+      "reports": [
+        {
+          "name": "Timesheet Billing Summary",
+          "report_type": "Script Report",
+          "ref_doctype": "Timesheet"
+        },
+        {
+          "name": "Daily Timesheet Summary",
+          "report_type": "Script Report",
+          "ref_doctype": "Timesheet"
+        },
+        {
+          "name": "Project Summary",
+          "report_type": "Script Report",
+          "ref_doctype": "Project"
+        },
+        {
+          "name": "Project wise Stock Tracking",
+          "report_type": "Script Report",
+          "ref_doctype": "Project"
+        },
+        {
+          "name": "Delayed Tasks Summary",
+          "report_type": "Script Report",
+          "ref_doctype": "Task"
+        }
+      ]
+    },
+    "Communication": {
+      "doctypes": [
+        {
+          "name": "Communication Medium",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Communication Medium Timeslot",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        }
+      ],
+      "reports": []
+    },
+    "Utilities": {
+      "doctypes": [
+        {
+          "name": "Rename Tool",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Video",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Portal User",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Video Settings",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        }
+      ],
+      "reports": [
+        {
+          "name": "YouTube Interactions",
+          "report_type": "Script Report",
+          "ref_doctype": "Video"
+        }
+      ]
+    },
+    "EDI": {
+      "doctypes": [
+        {
+          "name": "Common Code",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Code List",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        }
+      ],
+      "reports": []
+    },
+    "Buying": {
+      "doctypes": [
+        {
+          "name": "Request for Quotation Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Supplier Quotation",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Supplier Scorecard Variable",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Supplier Quotation Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Supplier Scorecard",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Request for Quotation Supplier",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Purchase Order Item Supplied",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Request for Quotation",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Supplier Scorecard Period",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Customer Number At Supplier",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Supplier Scorecard Criteria",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Supplier",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Supplier Scorecard Scoring Variable",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Supplier Scorecard Scoring Standing",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Purchase Order",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Buying Settings",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Purchase Receipt Item Supplied",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Supplier Scorecard Scoring Criteria",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Purchase Order Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Supplier Scorecard Standing",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        }
+      ],
+      "reports": [
+        {
+          "name": "Procurement Tracker",
+          "report_type": "Script Report",
+          "ref_doctype": "Purchase Order"
+        },
+        {
+          "name": "Supplier Quotation Comparison",
+          "report_type": "Script Report",
+          "ref_doctype": "Supplier Quotation"
+        },
+        {
+          "name": "Purchase Order Analysis",
+          "report_type": "Script Report",
+          "ref_doctype": "Purchase Order"
+        },
+        {
+          "name": "Purchase Analytics",
+          "report_type": "Script Report",
+          "ref_doctype": "Purchase Order"
+        },
+        {
+          "name": "Subcontracted Raw Materials To Be Transferred",
+          "report_type": "Script Report",
+          "ref_doctype": "Subcontracting Order"
+        },
+        {
+          "name": "Requested Items to Order and Receive",
+          "report_type": "Script Report",
+          "ref_doctype": "Material Request"
+        },
+        {
+          "name": "Subcontracted Item To Be Received",
+          "report_type": "Script Report",
+          "ref_doctype": "Subcontracting Order"
+        },
+        {
+          "name": "Purchase Order Trends",
+          "report_type": "Script Report",
+          "ref_doctype": "Purchase Order"
+        },
+        {
+          "name": "Subcontract Order Summary",
+          "report_type": "Script Report",
+          "ref_doctype": "Subcontracting Order"
+        },
+        {
+          "name": "Item-wise Purchase History",
+          "report_type": "Script Report",
+          "ref_doctype": "Purchase Order"
+        }
+      ]
+    },
+    "Bulk Transaction": {
+      "doctypes": [
+        {
+          "name": "Bulk Transaction Log Detail",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Bulk Transaction Log",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        }
+      ],
+      "reports": []
+    },
+    "Stock": {
+      "doctypes": [
+        {
+          "name": "Stock Reposting Settings",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Stock Entry",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Shipment Parcel Template",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Item Website Specification",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Manufacturer",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Warehouse Type",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Quality Inspection Parameter",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Price List",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "UOM Category",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Quality Inspection Reading",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Item Price",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Purchase Receipt",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Stock Reservation Entry",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Item Quality Inspection Parameter",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Shipment",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Delivery Trip",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Stock Reconciliation Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Delivery Settings",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Variant Field",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Bin",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Stock Settings",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Item Tax",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Item Supplier",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Landed Cost Vendor Invoice",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Purchase Receipt Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Item Variant Settings",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Item Reorder",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Stock Closing Balance",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Item Variant",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Repost Item Valuation",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Packing Slip Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Stock Entry Type",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Serial No",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Shipment Parcel",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Landed Cost Purchase Receipt",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Delivery Note",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Delivery Stop",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Item Default",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Material Request Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Delivery Note Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Stock Closing Entry",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Serial and Batch Bundle",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Packing Slip",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Stock Ledger Entry",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Stock Reconciliation",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Item Variant Attribute",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Item Alternative",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Quality Inspection",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Quick Stock Balance",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Item Lead Time",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Inventory Dimension",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Packed Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Pick List Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Item Customer Detail",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "UOM Conversion Detail",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Quality Inspection Template",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Item Attribute Value",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Quality Inspection Parameter Group",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Serial and Batch Entry",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Pick List",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Item Manufacturer",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Landed Cost Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Batch",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Landed Cost Taxes and Charges",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Putaway Rule",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Material Request",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Customs Tariff Number",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Shipment Delivery Note",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Landed Cost Voucher",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Warehouse",
+          "submittable": false,
+          "single": false,
+          "tree": true
+        },
+        {
+          "name": "Stock Entry Detail",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Price List Country",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Item Barcode",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Item Attribute",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        }
+      ],
+      "reports": [
+        {
+          "name": "Stock Qty vs Serial No Count",
+          "report_type": "Script Report",
+          "ref_doctype": "Item"
+        },
+        {
+          "name": "Batch Item Expiry Status",
+          "report_type": "Script Report",
+          "ref_doctype": "Stock Ledger Entry"
+        },
+        {
+          "name": "Item Shortage Report",
+          "report_type": "Script Report",
+          "ref_doctype": "Bin"
+        },
+        {
+          "name": "Serial and Batch Summary",
+          "report_type": "Script Report",
+          "ref_doctype": "Serial and Batch Bundle"
+        },
+        {
+          "name": "Warehouse Wise Stock Balance",
+          "report_type": "Script Report",
+          "ref_doctype": "Stock Ledger Entry"
+        },
+        {
+          "name": "Available Batch Report",
+          "report_type": "Script Report",
+          "ref_doctype": "Stock Ledger Entry"
+        },
+        {
+          "name": "Product Bundle Balance",
+          "report_type": "Script Report",
+          "ref_doctype": "Stock Ledger Entry"
+        },
+        {
+          "name": "Stock Analytics",
+          "report_type": "Script Report",
+          "ref_doctype": "Stock Entry"
+        },
+        {
+          "name": "Delayed Item Report",
+          "report_type": "Script Report",
+          "ref_doctype": "Delivery Note"
+        },
+        {
+          "name": "FIFO Queue vs Qty After Transaction Comparison",
+          "report_type": "Script Report",
+          "ref_doctype": "Stock Ledger Entry"
+        },
+        {
+          "name": "Items To Be Requested",
+          "report_type": "Query Report",
+          "ref_doctype": "Material Request"
+        },
+        {
+          "name": "Item Balance (Simple)",
+          "report_type": "Query Report",
+          "ref_doctype": "Bin"
+        },
+        {
+          "name": "Item-wise Price List Rate",
+          "report_type": "Report Builder",
+          "ref_doctype": "Item Price"
+        },
+        {
+          "name": "Material Requests for which Supplier Quotations are not created",
+          "report_type": "Query Report",
+          "ref_doctype": "Material Request"
+        },
+        {
+          "name": "Stock Ledger Variance",
+          "report_type": "Script Report",
+          "ref_doctype": "Stock Ledger Entry"
+        },
+        {
+          "name": "Warehouse wise Item Balance Age and Value",
+          "report_type": "Script Report",
+          "ref_doctype": "Stock Ledger Entry"
+        },
+        {
+          "name": "Serial No Status",
+          "report_type": "Report Builder",
+          "ref_doctype": "Serial No"
+        },
+        {
+          "name": "Stock Balance",
+          "report_type": "Script Report",
+          "ref_doctype": "Stock Ledger Entry"
+        },
+        {
+          "name": "Item Prices",
+          "report_type": "Script Report",
+          "ref_doctype": "Stock Ledger Entry"
+        },
+        {
+          "name": "Landed Cost Report",
+          "report_type": "Script Report",
+          "ref_doctype": "Landed Cost Voucher"
+        },
+        {
+          "name": "BOM Search",
+          "report_type": "Script Report",
+          "ref_doctype": "BOM"
+        },
+        {
+          "name": "Delayed Order Report",
+          "report_type": "Script Report",
+          "ref_doctype": "Delivery Note"
+        },
+        {
+          "name": "Stock and Account Value Comparison",
+          "report_type": "Script Report",
+          "ref_doctype": "Stock Ledger Entry"
+        },
+        {
+          "name": "Total Stock Summary",
+          "report_type": "Script Report",
+          "ref_doctype": "Stock Entry"
+        },
+        {
+          "name": "Delivery Note Trends",
+          "report_type": "Script Report",
+          "ref_doctype": "Delivery Note"
+        },
+        {
+          "name": "Reserved Stock",
+          "report_type": "Script Report",
+          "ref_doctype": "Stock Reservation Entry"
+        },
+        {
+          "name": "Stock Ledger Invariant Check",
+          "report_type": "Script Report",
+          "ref_doctype": "Stock Ledger Entry"
+        },
+        {
+          "name": "Available Serial No",
+          "report_type": "Script Report",
+          "ref_doctype": "Stock Ledger Entry"
+        },
+        {
+          "name": "Serial No and Batch Traceability",
+          "report_type": "Script Report",
+          "ref_doctype": "Serial and Batch Bundle"
+        },
+        {
+          "name": "Requested Items To Be Transferred",
+          "report_type": "Query Report",
+          "ref_doctype": "Stock Entry"
+        },
+        {
+          "name": "Stock Ageing",
+          "report_type": "Script Report",
+          "ref_doctype": "Item"
+        },
+        {
+          "name": "Stock Qty vs Batch Qty",
+          "report_type": "Script Report",
+          "ref_doctype": "Item"
+        },
+        {
+          "name": "Item Wise Consumption",
+          "report_type": "Script Report",
+          "ref_doctype": "Stock Ledger Entry"
+        },
+        {
+          "name": "Serial No Service Contract Expiry",
+          "report_type": "Report Builder",
+          "ref_doctype": "Serial No"
+        },
+        {
+          "name": "Stock Projected Qty",
+          "report_type": "Script Report",
+          "ref_doctype": "Item"
+        },
+        {
+          "name": "Serial No Warranty Expiry",
+          "report_type": "Report Builder",
+          "ref_doctype": "Serial No"
+        },
+        {
+          "name": "COGS By Item Group",
+          "report_type": "Script Report",
+          "ref_doctype": "GL Entry"
+        },
+        {
+          "name": "Itemwise Recommended Reorder Level",
+          "report_type": "Script Report",
+          "ref_doctype": "Item"
+        },
+        {
+          "name": "Item Variant Details",
+          "report_type": "Script Report",
+          "ref_doctype": "Item"
+        },
+        {
+          "name": "Incorrect Balance Qty After Transaction",
+          "report_type": "Script Report",
+          "ref_doctype": "Stock Ledger Entry"
+        },
+        {
+          "name": "Purchase Receipt Trends",
+          "report_type": "Script Report",
+          "ref_doctype": "Purchase Receipt"
+        },
+        {
+          "name": "Item Price Stock",
+          "report_type": "Script Report",
+          "ref_doctype": "Item"
+        },
+        {
+          "name": "Incorrect Stock Value Report",
+          "report_type": "Script Report",
+          "ref_doctype": "Stock Ledger Entry"
+        },
+        {
+          "name": "Incorrect Serial and Batch Bundle",
+          "report_type": "Script Report",
+          "ref_doctype": "Serial and Batch Bundle"
+        },
+        {
+          "name": "Stock Ledger",
+          "report_type": "Script Report",
+          "ref_doctype": "Stock Ledger Entry"
+        },
+        {
+          "name": "Batch-Wise Balance History",
+          "report_type": "Script Report",
+          "ref_doctype": "Stock Ledger Entry"
+        },
+        {
+          "name": "Incorrect Serial No Valuation",
+          "report_type": "Script Report",
+          "ref_doctype": "Stock Ledger Entry"
+        },
+        {
+          "name": "Serial No Ledger",
+          "report_type": "Script Report",
+          "ref_doctype": "Stock Ledger Entry"
+        },
+        {
+          "name": "Negative Batch Report",
+          "report_type": "Script Report",
+          "ref_doctype": "Serial and Batch Bundle"
+        }
+      ]
+    },
+    "Selling": {
+      "doctypes": [
+        {
+          "name": "Supplier Number At Customer",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Customer",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Sales Order",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Party Specific Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Sales Order Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Installation Note Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Quotation",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Sales Team",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Customer Credit Limit",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Product Bundle Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Industry Type",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Delivery Schedule Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Selling Settings",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Product Bundle",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "SMS Center",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Installation Note",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Quotation Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Sales Partner Type",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        }
+      ],
+      "reports": [
+        {
+          "name": "Customer Credit Balance",
+          "report_type": "Script Report",
+          "ref_doctype": "Customer"
+        },
+        {
+          "name": "Item-wise Sales History",
+          "report_type": "Script Report",
+          "ref_doctype": "Sales Order"
+        },
+        {
+          "name": "Territory Target Variance Based On Item Group",
+          "report_type": "Script Report",
+          "ref_doctype": "Sales Order"
+        },
+        {
+          "name": "Address And Contacts",
+          "report_type": "Script Report",
+          "ref_doctype": "Address"
+        },
+        {
+          "name": "Sales Partner Transaction Summary",
+          "report_type": "Script Report",
+          "ref_doctype": "Sales Order"
+        },
+        {
+          "name": "Sales Order Analysis",
+          "report_type": "Script Report",
+          "ref_doctype": "Sales Order"
+        },
+        {
+          "name": "Sales Person-wise Transaction Summary",
+          "report_type": "Script Report",
+          "ref_doctype": "Sales Order"
+        },
+        {
+          "name": "Sales Partner Commission Summary",
+          "report_type": "Script Report",
+          "ref_doctype": "Sales Order"
+        },
+        {
+          "name": "Territory-wise Sales",
+          "report_type": "Script Report",
+          "ref_doctype": "Opportunity"
+        },
+        {
+          "name": "Customer-wise Item Price",
+          "report_type": "Script Report",
+          "ref_doctype": "Customer"
+        },
+        {
+          "name": "Customers Without Any Sales Transactions",
+          "report_type": "Query Report",
+          "ref_doctype": "Sales Invoice"
+        },
+        {
+          "name": "Available Stock for Packing Items",
+          "report_type": "Script Report",
+          "ref_doctype": "Product Bundle"
+        },
+        {
+          "name": "Sales Person Commission Summary",
+          "report_type": "Script Report",
+          "ref_doctype": "Sales Order"
+        },
+        {
+          "name": "Sales Analytics",
+          "report_type": "Script Report",
+          "ref_doctype": "Sales Order"
+        },
+        {
+          "name": "Sales Order Trends",
+          "report_type": "Script Report",
+          "ref_doctype": "Sales Order"
+        },
+        {
+          "name": "Sales Person Target Variance Based On Item Group",
+          "report_type": "Script Report",
+          "ref_doctype": "Sales Order"
+        },
+        {
+          "name": "Lost Quotations",
+          "report_type": "Script Report",
+          "ref_doctype": "Quotation"
+        },
+        {
+          "name": "Pending SO Items For Purchase Request",
+          "report_type": "Script Report",
+          "ref_doctype": "Sales Order"
+        },
+        {
+          "name": "Inactive Customers",
+          "report_type": "Script Report",
+          "ref_doctype": "Sales Order"
+        },
+        {
+          "name": "Customer Acquisition and Loyalty",
+          "report_type": "Script Report",
+          "ref_doctype": "Customer"
+        },
+        {
+          "name": "Sales Partner Target Variance based on Item Group",
+          "report_type": "Script Report",
+          "ref_doctype": "Sales Order"
+        },
+        {
+          "name": "Payment Terms Status for Sales Order",
+          "report_type": "Script Report",
+          "ref_doctype": "Sales Order"
+        },
+        {
+          "name": "Quotation Trends",
+          "report_type": "Script Report",
+          "ref_doctype": "Quotation"
+        }
+      ]
+    },
+    "Setup": {
+      "doctypes": [
+        {
+          "name": "Authorization Rule",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Employee Group",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Terms and Conditions",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Target Detail",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "UOM Conversion Factor",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Branch",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Global Defaults",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Designation",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Employee External Work History",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Incoterm",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Department",
+          "submittable": false,
+          "single": false,
+          "tree": true
+        },
+        {
+          "name": "Employee Education",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Item Group",
+          "submittable": false,
+          "single": false,
+          "tree": true
+        },
+        {
+          "name": "Sales Person",
+          "submittable": false,
+          "single": false,
+          "tree": true
+        },
+        {
+          "name": "Transaction Deletion Record",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Driver",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Brand",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Employee Internal Work History",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Territory",
+          "submittable": false,
+          "single": false,
+          "tree": true
+        },
+        {
+          "name": "Holiday",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Employee",
+          "submittable": false,
+          "single": false,
+          "tree": true
+        },
+        {
+          "name": "Vehicle",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Holiday List",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Party Type",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Supplier Group",
+          "submittable": false,
+          "single": false,
+          "tree": true
+        },
+        {
+          "name": "Email Digest Recipient",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Email Digest",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Quotation Lost Reason",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Website Item Group",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Transaction Deletion Record Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Customer Group",
+          "submittable": false,
+          "single": false,
+          "tree": true
+        },
+        {
+          "name": "Company",
+          "submittable": false,
+          "single": false,
+          "tree": true
+        },
+        {
+          "name": "Authorization Control",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Quotation Lost Reason Detail",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Currency Exchange",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Employee Group Table",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "UOM",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Driving License Category",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Transaction Deletion Record To Delete",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Sales Partner",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        }
+      ],
+      "reports": []
+    },
+    "Subcontracting": {
+      "doctypes": [
+        {
+          "name": "Subcontracting Inward Order Received Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Subcontracting Order Service Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Subcontracting Inward Order",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Subcontracting Inward Order Service Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Subcontracting Inward Order Secondary Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Subcontracting Order Supplied Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Subcontracting BOM",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Subcontracting Inward Order Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Subcontracting Receipt Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Subcontracting Order",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Subcontracting Receipt",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Subcontracting Receipt Supplied Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Subcontracting Order Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        }
+      ],
+      "reports": []
+    }
+  },
+  "hrms": {
+    "Payroll": {
+      "doctypes": [
+        {
+          "name": "Employee Tax Exemption Sub Category",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Payroll Period",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Payroll Employee Detail",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Bulk Salary Structure Assignment",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Employee Other Income",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Gratuity Rule Slab",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Arrear",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Gratuity Rule",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Additional Salary",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Payroll Settings",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Salary Withholding",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Payroll Entry",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Payroll Correction",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Employee Benefit Ledger",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Employee Benefit Detail",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Salary Slip Leave",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Salary Withholding Cycle",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Employee Tax Exemption Proof Submission",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Employee Tax Exemption Category",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Salary Structure",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Employee Incentive",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Payroll Period Date",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Employee Tax Exemption Proof Submission Detail",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Salary Slip",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Employee Tax Exemption Declaration Category",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Salary Slip Timesheet",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Employee Benefit Application",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Gratuity",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Salary Structure Assignment",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Salary Detail",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Employee Tax Exemption Declaration",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Payroll Correction Child",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Salary Slip Loan",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Employee Cost Center",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Gratuity Applicable Component",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Employee Benefit Application Detail",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Retention Bonus",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Income Tax Slab",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Employee Benefit Claim",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Taxable Salary Slab",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Income Tax Slab Other Charges",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Salary Component",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Salary Component Account",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        }
+      ],
+      "reports": [
+        {
+          "name": "Salary Register",
+          "report_type": "Script Report",
+          "ref_doctype": "Salary Slip"
+        },
+        {
+          "name": "Professional Tax Deductions",
+          "report_type": "Script Report",
+          "ref_doctype": "Salary Slip"
+        },
+        {
+          "name": "Bank Remittance",
+          "report_type": "Script Report",
+          "ref_doctype": "Payroll Entry"
+        },
+        {
+          "name": "Income Tax Deductions",
+          "report_type": "Script Report",
+          "ref_doctype": "Salary Slip"
+        },
+        {
+          "name": "Provident Fund Deductions",
+          "report_type": "Script Report",
+          "ref_doctype": "Salary Slip"
+        },
+        {
+          "name": "Salary Payments via ECS",
+          "report_type": "Script Report",
+          "ref_doctype": "Salary Slip"
+        },
+        {
+          "name": "Accrued Earnings Report",
+          "report_type": "Script Report",
+          "ref_doctype": "Employee Benefit Ledger"
+        },
+        {
+          "name": "Income Tax Computation",
+          "report_type": "Script Report",
+          "ref_doctype": "Salary Slip"
+        },
+        {
+          "name": "Salary Payments Based On Payment Mode",
+          "report_type": "Script Report",
+          "ref_doctype": "Salary Slip"
+        }
+      ]
+    },
+    "HR": {
+      "doctypes": [
+        {
+          "name": "Employee Referral",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Goal",
+          "submittable": false,
+          "single": false,
+          "tree": true
+        },
+        {
+          "name": "Employee Feedback Rating",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Leave Allocation",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Shift Type",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Earned Leave Schedule",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Employee Feedback Criteria",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Employee Grade",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Training Result Employee",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Full and Final Statement",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Leave Policy",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Appraisal Cycle",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Interest",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Leave Block List Allow",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Interview",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "PWA Notification",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Employee Attendance Tool",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Staffing Plan Detail",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Shift Assignment",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Overtime Salary Component",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Daily Work Summary Group",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Appointment Letter",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Appraisal Goal",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Travel Request Costing",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Leave Policy Assignment",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Expense Claim Detail",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Expected Skill Set",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Upload Attendance",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Training Result",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Vehicle Service Item",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Full and Final Outstanding Statement",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Vehicle Log",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Offer Term",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Shift Schedule Assignment",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Expense Claim Advance",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Overtime Details",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Employee Skill",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Employee Onboarding Template",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Employee Health Insurance",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Shift Location",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Employee Skill Map",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Attendance Request",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Leave Block List",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Employee Onboarding",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Employee Property History",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Daily Work Summary Group User",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Overtime Type",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Appraisee",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Vehicle Service",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Leave Application",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Appraisal Template",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Employee Training",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Skill",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Job Requisition",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Leave Control Panel",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Holiday List Assignment",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Training Feedback",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Shift Request",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Employee Boarding Activity",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Exit Interview",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Designation Skill",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Job Opening Template",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Leave Type",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Employee Checkin",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "HR Settings",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "KRA",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Employee Promotion",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Attendance",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Leave Encashment",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Daily Work Summary",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Interviewer",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Skill Assessment",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Purpose of Travel",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Interview Type",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Employee Advance",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Job Applicant",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Employee Transfer",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Leave Ledger Entry",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Employee Grievance",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Job Offer",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Employee Separation Template",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Expense Claim Account",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Expense Claim",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Travel Request",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Expense Claim Type",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Overtime Slip",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Compensatory Leave Request",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Grievance Type",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Leave Period",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Appraisal Template Goal",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Interview Detail",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Identification Document Type",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Job Applicant Source",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Job Opening",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Leave Adjustment",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Full and Final Asset",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Interview Feedback",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Expense Taxes and Charges",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Appointment Letter Template",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Leave Policy Detail",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Shift Schedule",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Training Event Employee",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Department Approver",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Training Event",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Appraisal",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Staffing Plan",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Training Program",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Appointment Letter content",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Employee Performance Feedback",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Employee Separation",
+          "submittable": true,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Employment Type",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Travel Itinerary",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Job Offer Term Template",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Appraisal KRA",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Shift Assignment Tool",
+          "submittable": false,
+          "single": true,
+          "tree": false
+        },
+        {
+          "name": "Job Offer Term",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        },
+        {
+          "name": "Leave Block List Date",
+          "submittable": false,
+          "single": false,
+          "tree": false
+        }
+      ],
+      "reports": [
+        {
+          "name": "Employee Leave Balance",
+          "report_type": "Script Report",
+          "ref_doctype": "Employee"
+        },
+        {
+          "name": "Employee Birthday",
+          "report_type": "Script Report",
+          "ref_doctype": "Employee"
+        },
+        {
+          "name": "Daily Work Summary Replies",
+          "report_type": "Script Report",
+          "ref_doctype": "Daily Work Summary"
+        },
+        {
+          "name": "Project Profitability",
+          "report_type": "Script Report",
+          "ref_doctype": "Timesheet"
+        },
+        {
+          "name": "Shift Attendance",
+          "report_type": "Script Report",
+          "ref_doctype": "Attendance"
+        },
+        {
+          "name": "Leave Ledger",
+          "report_type": "Script Report",
+          "ref_doctype": "Leave Ledger Entry"
+        },
+        {
+          "name": "Appraisal Overview",
+          "report_type": "Script Report",
+          "ref_doctype": "Appraisal"
+        },
+        {
+          "name": "Unpaid Expense Claim",
+          "report_type": "Script Report",
+          "ref_doctype": "Expense Claim"
+        },
+        {
+          "name": "Employee Exits",
+          "report_type": "Script Report",
+          "ref_doctype": "Exit Interview"
+        },
+        {
+          "name": "Employee Advance Summary",
+          "report_type": "Script Report",
+          "ref_doctype": "Employee Advance"
+        },
+        {
+          "name": "Recruitment Analytics",
+          "report_type": "Script Report",
+          "ref_doctype": "Staffing Plan"
+        },
+        {
+          "name": "Employee Hours Utilization Based On Timesheet",
+          "report_type": "Script Report",
+          "ref_doctype": "Timesheet"
+        },
+        {
+          "name": "Vehicle Expenses",
+          "report_type": "Script Report",
+          "ref_doctype": "Vehicle"
+        },
+        {
+          "name": "Employee Leave Balance Summary",
+          "report_type": "Script Report",
+          "ref_doctype": "Employee"
+        },
+        {
+          "name": "Employee Analytics",
+          "report_type": "Script Report",
+          "ref_doctype": "Employee"
+        },
+        {
+          "name": "Monthly Attendance Sheet",
+          "report_type": "Script Report",
+          "ref_doctype": "Attendance"
+        },
+        {
+          "name": "Employee Information",
+          "report_type": "Report Builder",
+          "ref_doctype": "Employee"
+        },
+        {
+          "name": "Employees working on a holiday",
+          "report_type": "Script Report",
+          "ref_doctype": "Attendance"
+        }
+      ]
+    }
+  }
+}
